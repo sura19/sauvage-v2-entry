@@ -1,0 +1,7 @@
+# Sauvage at Home: One DIY Recipe (v2)
+
+[![make.fun · u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82.svg)](https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
+[![make.fun · rank](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/sura19/sauvage-v2-entry/rank.svg)](https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
+[![make.fun · reward](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/sura19/sauvage-v2-entry/reward.svg)](https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
+
+A short DIY recipe that recreates the Dior Sauvage scent at home from its public notes: Calabrian bergamot on top, Sichuan pepper, lavender and star anise in the heart, ambroxan and vanilla at the base. Unlike a straight full-size batch, this version starts with a 5 mL trial vial — measured entirely in drops, so no scale is needed — with smell checkpoints during maceration and a fix-it rule for each, then scales the winning ratio ×6 into a 30 mL bottle. `main.ts` writes the recipe to `/output/entry.txt`.
